@@ -13,7 +13,7 @@ from esphome.const import (
 )
 
 UNIT_CFM = "CFM"
-UNIT_PERIOD = "/60 min"
+UNIT_PERIOD = "min / h"
 
 from .. import CONF_BROAN_ID, BroanComponent, broan_ns
 
