@@ -822,6 +822,7 @@ std::string BroanComponent::activeModeToString( int code )
 		case 4: return "manual";
 		case 6: return "recirculate";
 		case 7: return "recirculate";
+		case 9: return "defrosting";
 	}
 	
 
