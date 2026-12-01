@@ -475,7 +475,7 @@ void BroanComponent::parseBroanFields(const std::vector<uint8_t>& message)
 				if( !intermittent_period_number_ )
 					continue;
 
-				intermittent_period_number_->publish_state(pField->m_value.m_nValue /* / 1000 */ );
+				intermittent_period_number_->publish_state(pField->m_value.m_nValue / 60.0f );
 			break;
 #endif
 #ifdef USE_SWITCH
