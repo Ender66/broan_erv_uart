@@ -5,7 +5,7 @@ namespace broan {
 
 void IntermittentPeriodNumber::control(float value)
 {
-	this->parent_->setIntermittentPeriod( value );
+	this->parent_->setIntermittentPeriod( value * 60.0f );
 }
 
 }  // namespace broan
