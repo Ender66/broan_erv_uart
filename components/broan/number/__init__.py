@@ -13,7 +13,7 @@ from esphome.const import (
 )
 
 UNIT_CFM = "CFM"
-UNIT_PERIOD = "Period"
+UNIT_PERIOD = "/60 min"
 
 from .. import CONF_BROAN_ID, BroanComponent, broan_ns
 
@@ -71,7 +71,7 @@ async def to_code(config):
 
     if intermittent_period_config := config.get(CONF_INT_PERIOD):
         h = await number.new_number(
-            intermittent_period_config, min_value=10, max_value=50000, step=1
+            intermittent_period_config, min_value=1, max_value=60, step=1
         )
         await cg.register_parented(h, config[CONF_BROAN_ID])
         cg.add(broan_component.set_intermittent_period_number(h))
